@@ -6,6 +6,8 @@ This script creates a comprehensive monitoring dashboard for Soroban RPC nodes
 
 import json
 
+import utils.transport
+import utils.session
 def create_soroban_dashboard():
     """Create the complete Soroban dashboard JSON"""
     
